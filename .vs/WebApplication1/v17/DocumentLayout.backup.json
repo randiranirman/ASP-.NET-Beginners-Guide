@@ -3,6 +3,34 @@
   "WorkspaceRootPath": "C:\\WebApplication1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\dto\\studentcoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:dto\\studentcoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\dto\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:dto\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\dto\\studentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:dto\\studentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|c:\\webapplication1\\migrations\\20251025170139_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D944A655-546A-4763-A831-6EF2AE5F060F}|WebApplication1.csproj|solutionrelative:migrations\\20251025170139_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -75,19 +103,110 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\repository\\Repository.cs",
+              "RelativeDocumentMoniker": "repository\\Repository.cs",
+              "ToolTip": "C:\\WebApplication1\\repository\\Repository.cs",
+              "RelativeToolTip": "repository\\Repository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:15:31.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "repository\\IRepository.cs",
+              "ToolTip": "C:\\WebApplication1\\repository\\IRepository.cs",
+              "RelativeToolTip": "repository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:06:40.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentCourseDto.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\Dto\\StudentCourseDto.cs",
+              "RelativeDocumentMoniker": "Dto\\StudentCourseDto.cs",
+              "ToolTip": "C:\\WebApplication1\\Dto\\StudentCourseDto.cs",
+              "RelativeToolTip": "Dto\\StudentCourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T17:15:34.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnrollmentDto.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\Dto\\EnrollmentDto.cs",
+              "RelativeDocumentMoniker": "Dto\\EnrollmentDto.cs",
+              "ToolTip": "C:\\WebApplication1\\Dto\\EnrollmentDto.cs",
+              "RelativeToolTip": "Dto\\EnrollmentDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T17:14:46.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\Dto\\CourseDto.cs",
+              "RelativeDocumentMoniker": "Dto\\CourseDto.cs",
+              "ToolTip": "C:\\WebApplication1\\Dto\\CourseDto.cs",
+              "RelativeToolTip": "Dto\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T17:13:24.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentProfileDto.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\Dto\\StudentProfileDto.cs",
+              "RelativeDocumentMoniker": "Dto\\StudentProfileDto.cs",
+              "ToolTip": "C:\\WebApplication1\\Dto\\StudentProfileDto.cs",
+              "RelativeToolTip": "Dto\\StudentProfileDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T17:12:24.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\WebApplication1\\Dto\\StudentDto.cs",
+              "RelativeDocumentMoniker": "Dto\\StudentDto.cs",
+              "ToolTip": "C:\\WebApplication1\\Dto\\StudentDto.cs",
+              "RelativeToolTip": "Dto\\StudentDto.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwB4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T17:10:33.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "20251025170139_Initial.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Migrations\\20251025170139_Initial.cs",
               "RelativeDocumentMoniker": "Migrations\\20251025170139_Initial.cs",
               "ToolTip": "C:\\WebApplication1\\Migrations\\20251025170139_Initial.cs",
               "RelativeToolTip": "Migrations\\20251025170139_Initial.cs",
-              "ViewState": "AgIAAIUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-25T17:01:40.643Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\WebApplication1\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -100,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -113,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "ApplicationDBContext.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Data\\ApplicationDBContext.cs",
               "RelativeDocumentMoniker": "Data\\ApplicationDBContext.cs",
@@ -126,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "StudentProfile.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Models\\StudentProfile.cs",
               "RelativeDocumentMoniker": "Models\\StudentProfile.cs",
@@ -139,7 +258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "StudentCourse.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Models\\StudentCourse.cs",
               "RelativeDocumentMoniker": "Models\\StudentCourse.cs",
@@ -152,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "Enrollment.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Models\\Enrollment.cs",
               "RelativeDocumentMoniker": "Models\\Enrollment.cs",
@@ -165,7 +284,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "Course.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Models\\Course.cs",
               "RelativeDocumentMoniker": "Models\\Course.cs",
@@ -178,7 +297,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\WebApplication1\\Models\\Student.cs",
               "RelativeDocumentMoniker": "Models\\Student.cs",
